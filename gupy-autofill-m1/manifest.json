@@ -1,0 +1,16 @@
+{
+  "name": "Gupy Autofill (Módulo 1 - Acadêmico)",
+  "version": "0.1.2",
+  "manifest_version": 3,
+  "action": { "default_popup": "popup.html" },
+  "permissions": ["storage", "activeTab", "scripting", "webNavigation"],
+  "host_permissions": ["*://*.gupy.io/*", "*://*.gupy.com.br/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.gupy.io/*", "*://*.gupy.com.br/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
